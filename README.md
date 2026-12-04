@@ -51,3 +51,7 @@ Add measured performance and an independently reviewed demonstration before clai
 ---
 
 [JVP / Engineering portfolio](https://github.com/JVP11)
+
+## Verified integration
+
+[CI run](https://github.com/JVP11/pulse-system-monitor/actions/runs/47272299327) passed the unit and localhost API tests after checkout was corrected to match the repository's Git object format. Browser interaction and host performance benchmarks are separate validation tasks.
