@@ -30,11 +30,19 @@ Each record contains a Unix timestamp and three percentage metrics. CPU sampling
 
 ## Constraints & validation
 
-Stop with Ctrl+C. No network traffic, persistence or alerting. Sampling reflects the local machine. Runtime validation is not yet recorded. Header graphics illustrate concepts, not measured outputs.
+Stop with Ctrl+C. No network traffic, persistence or alerting. Sampling reflects the local machine. See the verification section for automated checks; full runtime validation is not recorded. Header graphics illustrate concepts, not measured outputs.
+
+## Verification
+
+[![Verify](https://github.com/JVP11/pulse-system-monitor/actions/workflows/verify.yml/badge.svg)](https://github.com/JVP11/pulse-system-monitor/actions/workflows/verify.yml)
+
+Mocked CPU, memory and disk sampling.
+
+Run locally: `python -m unittest discover -v`.
 
 ## Next steps
 
-Add reproducible tests, measured performance and an independently reviewed demonstration before claiming production readiness.
+Add measured performance and an independently reviewed demonstration before claiming production readiness.
 
 ---
 
