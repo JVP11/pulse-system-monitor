@@ -1,23 +1,41 @@
+![PULSE — SYSTEM RESOURCE MONITOR](assets/header.svg)
+
 # PULSE
 
-**System resource monitoring** · Engineering Labs / JVP
+A local CLI that samples CPU, memory and disk utilization and emits JSON records. Useful for learning telemetry collection and system observability.
 
-## Overview
+**Stack:** Python / psutil · **Stage:** Educational prototype · **Origin:** AI-assisted engineering lab
 
-System resource monitoring. This is a small educational prototype developed with AI assistance; it is not a production-certified system.
+## Architecture
+
+```text
+Host metrics → JSON stream
+```
 
 ## Quick start
 
-Clone this repository and enter its directory.
+```bash
+git clone https://github.com/JVP11/pulse-system-monitor.git
+cd pulse-system-monitor
+```
 
-Install dependencies: `pip install -r requirements.txt`.
+```bash
+python -m pip install -r requirements.txt
+python pulse.py
+```
 
-Run: `python pulse.py`.
+## Expected behavior
 
-## Scope
+Each record contains a Unix timestamp and three percentage metrics. CPU sampling blocks for 0.5 seconds, then the loop sleeps for one second.
 
-Entry point: `pulse.py`. Prints CPU, memory and disk usage as JSON once per sampling cycle.
+## Constraints & validation
 
-## Status
+Stop with Ctrl+C. No network traffic, persistence or alerting. Sampling reflects the local machine. Runtime validation is not yet recorded. Header graphics illustrate concepts, not measured outputs.
 
-Initial prototype. Runtime validation and expanded tests are pending.
+## Next steps
+
+Add reproducible tests, measured performance and an independently reviewed demonstration before claiming production readiness.
+
+---
+
+[JVP / Engineering portfolio](https://github.com/JVP11)
