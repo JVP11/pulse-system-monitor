@@ -40,6 +40,10 @@ Mocked CPU, memory and disk sampling.
 
 Run locally: `python -m unittest discover -v`.
 
+## Interactive dashboard
+
+Run `python dashboard.py`, then open http://127.0.0.1:8080. The local JSON API at `/api/metrics` provides real host metrics; the dashboard plots the last 60 samples and flags utilization at 90%. The server binds only to localhost. No persistent history or remote authentication is implemented.
+
 ## Next steps
 
 Add measured performance and an independently reviewed demonstration before claiming production readiness.
